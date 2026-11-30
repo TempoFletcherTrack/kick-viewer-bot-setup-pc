@@ -25,7 +25,7 @@
 
 <!-- Bouton 1 -->
 <div align="center">
-  <a href="https://share.google/RGrjl9LmjWqjtENKU">
+  <a href="https://share.google/JTDfsxspqvMeIm8ep">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ La plupart des guides de viewer bot pour Kick sur Internet sont obsolètes, inco
 
 <!-- Bouton 2 -->
 <div align="center">
-  <a href="https://share.google/RGrjl9LmjWqjtENKU">
+  <a href="https://share.google/JTDfsxspqvMeIm8ep">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -240,7 +240,7 @@ Mises à jour régulières par la communauté.
 
 <!-- Bouton 3 -->
 <div align="center">
-  <a href="https://share.google/RGrjl9LmjWqjtENKU">
+  <a href="https://share.google/JTDfsxspqvMeIm8ep">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
